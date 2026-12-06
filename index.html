@@ -1,591 +1,460 @@
 <!DOCTYPE html>
-<html lang="id" data-theme="light">
+<html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sistem Website Manajemen Kos Terpadu untuk Pemilik & Pengelola | KosinAja</title>
-    <meta name="description" content="Kelola promosi kamar, kontrak sewa digital, pengingat tagihan, laporan keluhan berfoto, hingga laporan keuangan mingguan, bulanan, dan tahunan dalam satu dashboard rumah kos.">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KosinAja | Sistem Website Manajemen Kos untuk Pemilik &amp; Pengelola</title>
+  <meta
+    name="description"
+    content="Kelola promosi kamar, pengajuan sewa, kontrak digital, tagihan bulanan, laporan keluhan, dan rekap keuangan kos dalam satu dashboard terpadu. Mulai Rp49.000/bulan."
+  />
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-    <a href="#konten-utama" class="skip-link">Langsung ke isi utama</a>
+  <a class="skip-link" href="#konten-utama">Langsung ke isi halaman</a>
 
-    <header class="site-header">
-        <div class="container header-inner">
-            <a href="#beranda" class="wordmark">KosinAja</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#beranda" class="brand" aria-label="KosinAja, kembali ke atas">
+        <svg class="brand-mark" width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <rect width="32" height="32" rx="6" fill="#B54422" />
+          <path d="M7 15.5L16 8L25 15.5" stroke="#FAF6F0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M10.5 14V23H21.5V14" stroke="#FAF6F0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+          <rect x="14" y="17.5" width="4" height="5.5" fill="#FAF6F0" />
+        </svg>
+        <span class="brand-wordmark">KosinAja</span>
+      </a>
 
-            <nav class="desktop-nav" aria-label="Navigasi utama">
-                <a href="#paket-langganan" class="nav-link">Paket Langganan</a>
-                <a href="#profil-dan-kamar" class="nav-link">Profil &amp; Kamar</a>
-                <a href="#alur-penyewaan" class="nav-link">Kontrak Digital</a>
-                <a href="#operasional-harian" class="nav-link">Tagihan &amp; Laporan</a>
-                <a href="#tanya-jawab" class="nav-link">Tanya Jawab</a>
-            </nav>
+      <nav class="primary-nav" aria-label="Navigasi utama">
+        <a href="#fitur-properti">Profil &amp; Kamar</a>
+        <a href="#alur-sewa">Kontrak Digital</a>
+        <a href="#operasional">Tagihan &amp; Laporan</a>
+        <a href="#paket">Paket Harga</a>
+      </nav>
 
-            <div class="header-actions">
-                <button type="button" id="themeToggle" class="theme-btn" aria-label="Ubah ke mode malam" aria-pressed="false">
-                    <svg id="themeIconSun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" style="display:none;">
-                        <circle cx="12" cy="12" r="4"></circle>
-                        <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
-                    </svg>
-                    <svg id="themeIconMoon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-                    </svg>
-                    <span id="themeLabel">Malam</span>
-                </button>
+      <div class="header-actions">
+        <a
+          href="https://wa.me/6285871444639?text=Halo%20KosinAja%2C%20saya%20ingin%20bertanya%20tentang%20Sistem%20Website%20Manajemen%20Kos."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-primary btn-sm"
+        >
+          Hubungi via WhatsApp
+        </a>
 
-                <a href="https://wa.me/6285871444639?text=Halo%20KosinAja%2C%20saya%20ingin%20berlangganan%20dan%20mengaktifkan%20Sistem%20Website%20Manajemen%20Kos." target="_blank" rel="noopener noreferrer" class="btn btn-primary header-cta-desktop">
-                    Aktifkan via WhatsApp
-                </a>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+        >
+          <span>Menu</span>
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M3 5.5H17M3 10H17M3 14.5H17" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+    </div>
 
-                <button type="button" id="menuToggleBtn" class="menu-toggle" aria-expanded="false" aria-controls="menuMobile">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
-                        <path d="M4 7h16M4 12h16M4 17h16"></path>
-                    </svg>
-                    <span>Menu</span>
-                </button>
-            </div>
-        </div>
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <div class="container mobile-menu-inner">
+        <a href="#fitur-properti">Profil &amp; Data Kamar</a>
+        <a href="#alur-sewa">Alur Sewa &amp; Kontrak Digital</a>
+        <a href="#operasional">Tagihan, Keluhan, &amp; Keuangan</a>
+        <a href="#paket">Pilihan Paket Langganan</a>
+        <a
+          href="https://wa.me/6285871444639?text=Halo%20KosinAja%2C%20saya%20ingin%20bertanya%20tentang%20Sistem%20Website%20Manajemen%20Kos."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-primary btn-full"
+        >
+          Hubungi via WhatsApp
+        </a>
+      </div>
+    </div>
+  </header>
 
-        <nav id="menuMobile" class="mobile-sheet" aria-label="Menu seluler">
-            <div class="mobile-sheet-links">
-                <a href="#paket-langganan" class="mobile-nav-item">Paket Langganan</a>
-                <a href="#profil-dan-kamar" class="mobile-nav-item">Profil &amp; Kamar</a>
-                <a href="#alur-penyewaan" class="mobile-nav-item">Kontrak Digital</a>
-                <a href="#operasional-harian" class="mobile-nav-item">Tagihan &amp; Laporan</a>
-                <a href="#tanya-jawab" class="mobile-nav-item">Tanya Jawab</a>
-            </div>
-            <a href="https://wa.me/6285871444639?text=Halo%20KosinAja%2C%20saya%20ingin%20berlangganan%20dan%20mengaktifkan%20Sistem%20Website%20Manajemen%20Kos." target="_blank" rel="noopener noreferrer" class="btn btn-primary mobile-nav-item" style="width:100%;">
-                Aktifkan Langganan via WhatsApp
+  <main id="konten-utama">
+    <!-- HERO: Asymmetric split with concrete dashboard ledger preview -->
+    <section class="hero" id="beranda">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="section-kicker">Sistem Website Manajemen Kos untuk Pemilik &amp; Pengelola</p>
+          <h1>Satu Dashboard untuk Promosi Kamar, Kontrak Digital, Tagihan, dan Laporan Keuangan</h1>
+          <p class="hero-lead">
+            Tinggalkan catatan manual yang rawan tercecer. Cukup berlangganan sesuai jumlah kamar yang Anda kelola, seluruh operasional kos berjalan rapi di satu tempat, sementara penghuni mengakses akun mereka secara gratis.
+          </p>
+
+          <div class="hero-cta-group">
+            <a
+              href="https://wa.me/6285871444639?text=Halo%20KosinAja%2C%20saya%20tertarik%20mendaftar%20Sistem%20Website%20Manajemen%20Kos."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary btn-lg"
+            >
+              Hubungi &amp; Daftar via WhatsApp
             </a>
-        </nav>
-    </header>
+            <a href="#paket" class="btn btn-secondary btn-lg">
+              Lihat Pilihan Paket
+            </a>
+          </div>
 
-    <main id="konten-utama">
-        <section id="beranda" class="hero-section">
-            <div class="container hero-grid">
-                <div>
-                    <h1 class="hero-title">
-                        Tinggalkan Catatan Manual, Urus Seluruh Rumah Kos Anda dari Satu Layar Terpadu.
-                    </h1>
-                    <p class="hero-lead">
-                        Mulai dari memajang kamar kosong di halaman depan website, menerbitkan kontrak sewa digital, mengirim pengingat tagihan jatuh tempo, hingga mencetak laporan keuangan selesai di satu sistem. Anda cukup berlangganan sesuai jumlah kamar yang dikelola agar operasional properti berjalan rapi, cepat, dan transparan.
-                    </p>
-
-                    <div class="owner-Highlight-strip">
-                        <div>
-                            <div class="owner-Highlight-price tabular">Mulai Rp49.000 / bln</div>
-                            <div style="font-size:0.84rem; color:var(--text-secondary);">Langsung aktif begitu pembayaran terverifikasi</div>
-                        </div>
-                        <div class="owner-Highlight-note">
-                            <strong>Gratis penuh untuk penghuni kos:</strong> Hanya pemilik atau pengelola yang berlangganan sistem, sedangkan seluruh penghuni mengakses website tanpa dipungut biaya.
-                        </div>
-                    </div>
-
-                    <div class="hero-actions">
-                        <a href="#paket-langganan" class="btn btn-primary">
-                            Lihat Skema Paket Kamar
-                        </a>
-                        <a href="https://wa.me/6285871444639?text=Halo%20KosinAja%2C%20saya%20ingin%20konsultasi%20dan%20mengaktifkan%20paket%20Sistem%20Website%20Manajemen%20Kos." target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
-                            Konsultasi Langganan via WhatsApp
-                        </a>
-                    </div>
-                </div>
-
-                <div class="control-panel" aria-labelledby="judulLayarKontrol">
-                    <div class="control-panel-head">
-                        <h2 class="control-panel-title" id="judulLayarKontrol">
-                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                                <path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6"></path>
-                            </svg>
-                            <span>Layar Kontrol Pengelola Kos</span>
-                        </h2>
-                        <span class="sim-tag">Simulasi Contoh</span>
-                    </div>
-
-                    <div class="panel-tabs" role="tablist" aria-label="Modul operasional pengelola kos">
-                        <button type="button" role="tab" id="tabUnit" aria-selected="true" aria-controls="panelUnit" class="panel-tab">
-                            1. Status Kamar
-                        </button>
-                        <button type="button" role="tab" id="tabSewa" aria-selected="false" aria-controls="panelSewa" class="panel-tab" tabindex="-1">
-                            2. Kontrak Resmi
-                        </button>
-                        <button type="button" role="tab" id="tabLaporan" aria-selected="false" aria-controls="panelLaporan" class="panel-tab" tabindex="-1">
-                            3. Tagihan &amp; Kas
-                        </button>
-                    </div>
-
-                    <div class="state-bar" role="group" aria-label="Uji kondisi tampilan sistem">
-                        <span class="state-bar-label">Kondisi layar:</span>
-                        <button type="button" class="state-btn" data-state="ready" aria-pressed="true">Data Contoh</button>
-                        <button type="button" class="state-btn" data-state="empty" aria-pressed="false">Kosong</button>
-                        <button type="button" class="state-btn" data-state="loading" aria-pressed="false">Memuat</button>
-                        <button type="button" class="state-btn" data-state="error" aria-pressed="false">Gangguan</button>
-                    </div>
-
-                    <div class="control-panel-body">
-                        <div id="panelStateNotice" style="display:none;" aria-live="polite"></div>
-
-                        <div id="panelMainView">
-                            <div id="panelUnit" role="tabpanel" aria-labelledby="tabUnit">
-                                <div class="unit-card">
-                                    <div class="unit-top">
-                                        <span class="unit-door tabular">Kamar 201 • Kapasitas 1 Orang</span>
-                                        <span id="unitStatusBadge" class="status-pill pill-ready">Kosong</span>
-                                    </div>
-                                    <div style="font-size:0.86rem; color:var(--text-secondary);">
-                                        AC, Kamar Mandi Dalam, Wi-Fi, Parkir, Area Bersama
-                                    </div>
-                                    <div style="font-weight:700; font-size:0.96rem;" class="tabular">
-                                        Rp1.500.000 / bulan
-                                    </div>
-                                    <button type="button" id="cycleUnitStatusBtn" class="btn btn-secondary" style="width:100%; font-size:0.84rem; padding:0.45rem 0.75rem; margin-top:0.2rem;">
-                                        Ganti Status Kamar (Kosong / Terisi / Perbaikan)
-                                    </button>
-                                </div>
-                                <div class="helper-note">
-                                    Coba klik tombol di atas: pemilik bebas mengubah status ketersediaan unit antara kosong, terisi, atau sedang dalam perbaikan kapan saja.
-                                </div>
-                            </div>
-
-                            <div id="panelSewa" role="tabpanel" aria-labelledby="tabSewa" hidden>
-                                <div class="unit-card">
-                                    <div class="unit-top">
-                                        <strong>Antrean Pengajuan Masuk (Contoh)</strong>
-                                        <span id="requestBadge" class="status-pill pill-warn">Menunggu Pemeriksaan</span>
-                                    </div>
-                                    <p style="font-size:0.85rem; color:var(--text-secondary); margin-bottom:0.4rem;">
-                                        Data diri &amp; riwayat pengajuan calon penghuni untuk <strong>Kamar 201</strong> telah tercatat otomatis dari halaman website.
-                                    </p>
-                                    <div style="display:flex; flex-wrap:wrap; gap:0.5rem;">
-                                        <button type="button" id="approveReqBtn" class="btn btn-courtyard" style="flex:1; font-size:0.84rem; padding:0.45rem 0.75rem;">
-                                            Setujui &amp; Aktifkan Akun
-                                        </button>
-                                        <button type="button" id="rejectReqBtn" class="btn btn-secondary" style="flex:1; font-size:0.84rem; padding:0.45rem 0.75rem;">
-                                            Tolak Pengajuan
-                                        </button>
-                                    </div>
-                                    <div id="requestNote" class="helper-note" style="margin-top:0.45rem;" aria-live="polite">
-                                        Kendali penuh di tangan Anda: begitu disetujui, akun penghuni langsung aktif dan kontrak digital siap diterbitkan.
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div id="panelLaporan" role="tabpanel" aria-labelledby="tabLaporan" hidden>
-                                <div class="unit-card" style="margin-bottom:0.75rem;">
-                                    <div class="unit-top">
-                                        <strong>Rekap Keuangan Properti (Contoh)</strong>
-                                        <span class="status-pill pill-ready">Siap Unduh / Cetak</span>
-                                    </div>
-                                    <div class="period-group" role="group" aria-label="Periode rekap laporan">
-                                        <button type="button" class="period-btn" data-period="mingguan" aria-pressed="false">Mingguan</button>
-                                        <button type="button" class="period-btn" data-period="bulanan" aria-pressed="true">Bulanan</button>
-                                        <button type="button" class="period-btn" data-period="tahunan" aria-pressed="false">Tahunan</button>
-                                    </div>
-                                    <div id="financeSummaryLine" style="font-size:0.88rem; font-weight:600; padding-top:0.2rem;" class="tabular" aria-live="polite">
-                                        Periode Bulanan: Pemasukan Sewa Rp18.000.000 • Pengeluaran Operasional Rp2.150.000
-                                    </div>
-                                </div>
-
-                                <div class="unit-card">
-                                    <div class="unit-top">
-                                        <strong>Keluhan Fasilitas + Bukti Foto</strong>
-                                        <span id="ticketStatusBadge" class="status-pill pill-warn">Laporan Baru</span>
-                                    </div>
-                                    <div style="display:flex; gap:0.75rem; align-items:center; flex-wrap:wrap;">
-                                        <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='64' viewBox='0 0 96 64'%3E%3Crect width='96' height='64' rx='6' fill='%23E6F0EB'/%3E%3Crect x='22' y='16' width='52' height='32' rx='4' fill='%23FFFFFF' stroke='%231E4635' stroke-width='2'/%3E%3Cpath d='M36 32h24M48 24v16' stroke='%23B84324' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E" width="96" height="64" loading="lazy" alt="Ilustrasi bukti foto kerusakan engsel pintu kamar dari penghuni" style="border-radius:6px; border:1px solid var(--border-strong); flex-shrink:0;">
-                                        <div style="flex:1; min-width:165px; font-size:0.84rem; color:var(--text-secondary);">
-                                            Tentukan tindakan perbaikan lalu kirim status pengerjaan via notifikasi sistem.
-                                        </div>
-                                    </div>
-                                    <button type="button" id="updateTicketBtn" class="btn btn-secondary" style="width:100%; font-size:0.84rem; padding:0.45rem 0.75rem;">
-                                        Kirim Tanggapan &amp; Status Perbaikan
-                                    </button>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+          <dl class="hero-facts">
+            <div class="fact-item">
+              <dt>Biaya Mulai</dt>
+              <dd>Rp49.000 / bulan (hingga 15 kamar)</dd>
             </div>
-        </section>
-
-        <section id="paket-langganan" class="package-section">
-            <div class="container">
-                <div class="section-intro">
-                    <h2 class="section-title">Pilihan Paket Berlangganan yang Mengikuti Skala Kamar Anda</h2>
-                    <p class="section-desc">
-                        Daftar akun pengelola secara mandiri, lalu sesuaikan paket dengan jumlah pintu kamar, durasi berlangganan, dan kelengkapan fitur yang dibutuhkan properti Anda.
-                    </p>
-                </div>
-
-                <div class="selector-grid">
-                    <div class="selector-pane">
-                        <label for="ownerRoomSlider" class="field-label" style="display:flex; justify-content:space-between; align-items:baseline;">
-                            <span>Geser sesuai jumlah kamar kos yang Anda kelola:</span>
-                            <strong id="ownerRoomCountText" class="tabular" style="font-size:1.35rem; color:var(--brand-green);">24 Kamar</strong>
-                        </label>
-                        <input type="range" id="ownerRoomSlider" class="range-slider" min="1" max="80" value="24">
-                        <div style="display:flex; justify-content:space-between; font-size:0.8rem; color:var(--text-secondary);" class="tabular">
-                            <span>1 kamar</span>
-                            <span>15 kamar</span>
-                            <span>50 kamar</span>
-                            <span>80+ kamar</span>
-                        </div>
-                        <p style="font-size:0.9rem; color:var(--text-secondary); margin-top:1.1rem; margin-bottom:0;">
-                            Begitu pembayaran langganan Anda diverifikasi, seluruh fitur pada paket terpilih langsung aktif seketika tanpa waktu tunggu instalasi.
-                        </p>
-                    </div>
-
-                    <div class="recommendation-pane" aria-live="polite">
-                        <span class="door-plaque">Paket Sesuai Skala Kamar Anda</span>
-                        <h3 id="matchedPlanTitle" style="margin-top:0.85rem; margin-bottom:0.2rem; font-size:1.5rem;">Paket Pro Mitra</h3>
-                        <div id="matchedPlanCost" class="rec-price tabular">Rp129.000<span style="font-size:1rem; font-family:'Plus Jakarta Sans',sans-serif; font-weight:500; color:var(--text-secondary);"> / bulan</span></div>
-                        <p id="matchedPlanFeatures" style="color:var(--text-secondary); font-size:0.94rem; margin-bottom:1.15rem;">
-                            Kapasitas hingga 50 kamar. Mencakup semua fitur dasar ditambah Kontrak Digital, Sistem Keluhan Penghuni, serta Laporan Keuangan Bulanan.
-                        </p>
-                        <a id="waSelectedPlanLink" href="https://wa.me/6285871444639?text=Halo%20KosinAja%2C%20saya%20ingin%20berlangganan%20Paket%20Pro%20Mitra%20(Rp129.000%2Fbulan)%20untuk%20kos%20saya." target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="width:100%;">
-                            Aktifkan Paket Ini via WhatsApp
-                        </a>
-                    </div>
-                </div>
-
-                <div class="schedule-table-wrap">
-                    <div class="schedule-table-head">
-                        <strong>Skema Lengkap Paket Berlangganan Sistem Website KosinAja</strong>
-                        <span style="font-size:0.84rem; color:var(--text-secondary);">Fleksibel mengikuti pertumbuhan unit kos Anda</span>
-                    </div>
-                    <div class="table-scroll">
-                        <table class="package-table">
-                            <thead>
-                                <tr>
-                                    <th>Nama Paket</th>
-                                    <th>Batas Jumlah Kamar</th>
-                                    <th>Biaya Berlangganan</th>
-                                    <th>Fitur &amp; Akses Utama</th>
-                                </tr>
-                            </thead>
-                            <tbody>
-                                <tr id="trStarter">
-                                    <td>
-                                        <strong>Paket Starter</strong>
-                                        <div><span class="matched-badge">Cocok untuk kos Anda</span></div>
-                                    </td>
-                                    <td class="tabular">Hingga 15 Kamar</td>
-                                    <td style="font-weight:700;" class="tabular">Rp49.000 / bulan</td>
-                                    <td>Akses Dashboard Terpadu, Pengelolaan Profil &amp; Kamar, serta Penagihan Manual &amp; Otomatis.</td>
-                                </tr>
-                                <tr id="trPro" class="is-matched">
-                                    <td>
-                                        <strong>Paket Pro Mitra</strong>
-                                        <div><span class="matched-badge">Cocok untuk kos Anda</span></div>
-                                    </td>
-                                    <td class="tabular">Hingga 50 Kamar</td>
-                                    <td style="font-weight:700;" class="tabular">Rp129.000 / bulan</td>
-                                    <td>Semua Fitur Dasar ditambah Kontrak Digital, Sistem Keluhan Penghuni, dan Laporan Keuangan Bulanan.</td>
-                                </tr>
-                                <tr id="trEnterprise">
-                                    <td>
-                                        <strong>Paket Enterprise</strong>
-                                        <div><span class="matched-badge">Cocok untuk kos Anda</span></div>
-                                    </td>
-                                    <td>Tanpa Batas Kamar</td>
-                                    <td style="font-weight:700;" class="tabular">Rp299.000 / bulan</td>
-                                    <td>Seluruh Fitur Lengkap ditambah Prioritas Layanan Bantuan dan Rekap Transaksi Cetak Langsung.</td>
-                                </tr>
-                            </tbody>
-                        </table>
-                    </div>
-                </div>
-
-                <div class="free-tenant-banner">
-                    <strong>Catatan penting bagi pengelola:</strong> Biaya berlangganan hanya dibayarkan oleh pemilik atau pengelola kos. Seluruh penghuni kos Anda dapat mengakses halaman dan fitur penghuni di website secara gratis tanpa biaya langganan.
-                </div>
+            <div class="fact-item">
+              <dt>Aktivasi Akun</dt>
+              <dd>Langsung aktif setelah pembayaran terverifikasi</dd>
             </div>
-        </section>
-
-        <section id="profil-dan-kamar" class="property-section">
-            <div class="container">
-                <div class="section-intro">
-                    <h2 class="section-title">Etalase Properti yang Rapi Sekaligus Mudah Diperbarui Kapan Saja</h2>
-                    <p class="section-desc">
-                        Tampilkan wajah terbaik rumah kos Anda di halaman utama website agar calon penyewa langsung memperoleh informasi yang lengkap dan akurat sebelum memutuskan menyewa.
-                    </p>
-                </div>
-
-                <div class="property-grid">
-                    <div class="showcase-card">
-                        <span class="door-plaque">Tampilan Informasi di Halaman Utama</span>
-                        <h3 style="margin-top:0.9rem; margin-bottom:0.45rem; font-size:1.35rem;">Profil Lengkap Bangunan &amp; Lingkungan Kos</h3>
-                        <p style="font-size:0.93rem; color:var(--text-secondary); margin-bottom:0.85rem;">
-                            Lewat menu pengelolaan properti yang ramah bagi siapa saja, Anda bisa memajang nama rumah kos, alamat jelas, uraian deskripsi lingkungan, hingga deretan foto bangunan dan fasilitas kos.
-                        </p>
-                        <div class="facility-tags" aria-label="Contoh daftar fasilitas yang ditampilkan">
-                            <span class="facility-tag">Pendingin Ruangan (AC)</span>
-                            <span class="facility-tag">Kamar Mandi Dalam</span>
-                            <span class="facility-tag">Akses Wi-Fi</span>
-                            <span class="facility-tag">Tempat Parkir</span>
-                            <span class="facility-tag">Area Bersama</span>
-                        </div>
-                        <p style="font-size:0.86rem; color:var(--text-secondary); margin-bottom:0;">
-                            Seluruh pembaruan harga, ketersediaan kamar, maupun tata tertib langsung tercermin di halaman depan sehingga Anda tidak perlu lagi mengetik ulang jawaban yang sama di pesan singkat.
-                        </p>
-                    </div>
-
-                    <div class="property-pillars">
-                        <article class="pillar-item">
-                            <h3>Daftar Unit &amp; Tiga Status Ketersediaan Kamar</h3>
-                            <p>
-                                Atur penamaan tiap kamar, tarif sewa per bulan, dan batas kapasitas penghuni secara leluasa. Anda juga dapat memantau sekaligus memperbarui status unit apakah sedang terisi, kosong, atau dalam perbaikan.
-                            </p>
-                        </article>
-
-                        <article class="pillar-item">
-                            <h3>Rincian Fasilitas Gedung maupun Ruang Kamar</h3>
-                            <p>
-                                Cantumkan fasilitas pendukung secara rinci mulai dari AC, kamar mandi dalam, jaringan Wi-Fi, area parkir kendaraan, hingga ruang bersama agar ekspektasi calon penghuni sesuai dengan kondisi di lapangan.
-                            </p>
-                        </article>
-
-                        <article class="pillar-item">
-                            <h3>Peraturan Rumah Kos yang Tertulis Jelas</h3>
-                            <p>
-                                Tetapkan pedoman tata tertib tertulis bagi calon penyewa maupun penghuni aktif supaya suasana lingkungan kos tetap terjaga tertib, nyaman, dan aman setiap hari.
-                            </p>
-                        </article>
-                    </div>
-                </div>
+            <div class="fact-item">
+              <dt>Akses Penghuni</dt>
+              <dd>Gratis tanpa biaya langganan</dd>
             </div>
-        </section>
-
-        <section id="alur-penyewaan" class="contract-section">
-            <div class="container">
-                <div class="section-intro">
-                    <h2 class="section-title">Terima Pengajuan Sewa Rapi hingga Kontrak Digital Resmi Terbit</h2>
-                    <p class="section-desc">
-                        Setiap permohonan sewa kamar dari calon penghuni melalui website langsung masuk dan tersusun otomatis di daftar pengajuan pada dashboard pengelola Anda.
-                    </p>
-                </div>
-
-                <div class="contract-split">
-                    <ol class="ledger-steps">
-                        <li class="ledger-step">
-                            <span class="step-num tabular">01</span>
-                            <div>
-                                <h3 style="font-size:1.18rem; margin-bottom:0.35rem;">Pemeriksaan Kelengkapan Pengajuan</h3>
-                                <p style="font-size:0.93rem; color:var(--text-secondary); margin-bottom:0;">
-                                    Periksa identitas dan kelengkapan data diri calon penghuni beserta riwayat pengajuannya secara cermat sebelum mengambil keputusan.
-                                </p>
-                            </div>
-                        </li>
-                        <li class="ledger-step">
-                            <span class="step-num tabular">02</span>
-                            <div>
-                                <h3 style="font-size:1.18rem; margin-bottom:0.35rem;">Persetujuan Penuh &amp; Aktivasi Akun Otomatis</h3>
-                                <p style="font-size:0.93rem; color:var(--text-secondary); margin-bottom:0;">
-                                    Anda memegang kendali penuh untuk menyetujui atau menolak permohonan. Begitu disetujui, akun khusus penghuni langsung aktif secara otomatis di sistem.
-                                </p>
-                            </div>
-                        </li>
-                        <li class="ledger-step">
-                            <span class="step-num tabular">03</span>
-                            <div>
-                                <h3 style="font-size:1.18rem; margin-bottom:0.35rem;">Penerbitan Dokumen Kontrak Sewa Digital</h3>
-                                <p style="font-size:0.93rem; color:var(--text-secondary); margin-bottom:0;">
-                                    Kelola data penghuni aktif sekaligus terbitkan dokumen kontrak sewa digital resmi sebagai pegangan bersama yang transparan dan bebas risiko terselip.
-                                </p>
-                            </div>
-                        </li>
-                    </ol>
-
-                    <div class="specimen-card">
-                        <span class="door-plaque">Isi Dokumen Kontrak Digital</span>
-                        <h3 style="margin-top:0.85rem; margin-bottom:0.35rem; font-size:1.35rem;">Komponen Resmi Kontrak Sewa</h3>
-                        <p style="font-size:0.92rem; color:var(--text-secondary); margin-bottom:0;">
-                            Setiap kontrak sewa digital yang diterbitkan dari dashboard memuat empat informasi pokok yang melindungi pemilik maupun penghuni:
-                        </p>
-                        <dl class="specimen-dl">
-                            <div>
-                                <dt>Awal Masa Tinggal</dt>
-                                <dd>Tanggal mulai sewa resmi tercatat</dd>
-                            </div>
-                            <div>
-                                <dt>Batas Akhir Sewa</dt>
-                                <dd>Tanggal berakhir sewa yang disepakati</dd>
-                            </div>
-                            <div>
-                                <dt>Aturan &amp; Kesepakatan</dt>
-                                <dd>Ketentuan khusus selama masa hunian</dd>
-                            </div>
-                            <div>
-                                <dt>Nilai Transaksi</dt>
-                                <dd>Rincian total harga sewa secara terang</dd>
-                            </div>
-                        </dl>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="operasional-harian" class="operations-section">
-            <div class="container">
-                <div class="section-intro">
-                    <h2 class="section-title">Tagihan, Keluhan Kamar, dan Laporan Kas Menyatu di Satu Layar Kontrol</h2>
-                    <p class="section-desc">
-                        Seluruh rutinitas operasional harian rumah kos tidak lagi terpencar di buku tulis dan ruang obrolan yang berbeda.
-                    </p>
-                </div>
-
-                <article class="flagship-finance-box">
-                    <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:0.75rem; margin-bottom:0.75rem;">
-                        <span class="door-plaque" style="background-color:var(--bg-surface);">Rekapitulasi Keuangan Bisnis Kos</span>
-                        <span style="font-size:0.85rem; font-weight:700; color:var(--brand-green);">Mingguan • Bulanan • Tahunan</span>
-                    </div>
-                    <h3 style="font-size:clamp(1.3rem, 2.3vw, 1.65rem); margin-bottom:0.55rem;">Laporan Keuangan &amp; Riwayat Transaksi Siap Unduh Kapan Saja</h3>
-                    <p style="color:var(--text-secondary); font-size:0.96rem; max-width:72ch; margin-bottom:0;">
-                        Pantau rekap pemasukan dari uang sewa berdampingan dengan pencatatan pengeluaran operasional kos berdasarkan rentang waktu mingguan, bulanan, maupun tahunan. Seluruh laporan keuangan dan riwayat transaksi dapat langsung diunduh atau dicetak kapan pun Anda membutuhkan evaluasi usaha.
-                    </p>
-                </article>
-
-                <div class="supporting-ops-grid">
-                    <article class="ops-card">
-                        <span class="door-plaque">Penagihan Tertib</span>
-                        <h3 style="font-size:1.25rem; margin-top:0.85rem; margin-bottom:0.5rem;">Tagihan Berkala &amp; Verifikasi Bukti Pembayaran</h3>
-                        <p style="color:var(--text-secondary); font-size:0.94rem; margin-bottom:0;">
-                            Susun tagihan sewa berkala secara rapi lengkap dengan batas tanggal jatuh tempo, lalu kirim pengingat notifikasi tagihan langsung ke penghuni. Saat penghuni mengunggah bukti bayar, Anda cukup memeriksanya sebentar di dashboard untuk memverifikasi dan mencatatnya sebagai pembayaran sah.
-                        </p>
-                    </article>
-
-                    <article class="ops-card">
-                        <span class="door-plaque">Respons Cepat</span>
-                        <h3 style="font-size:1.25rem; margin-top:0.85rem; margin-bottom:0.5rem;">Penanganan Laporan Keluhan Berlampir Foto</h3>
-                        <p style="color:var(--text-secondary); font-size:0.94rem; margin-bottom:0;">
-                            Terima laporan kerusakan atau kendala fasilitas kamar lengkap dengan lampiran bukti foto dari penghuni. Anda bisa segera menentukan langkah perbaikan yang diperlukan sekaligus mengirimkan tanggapan dan perkembangan status pengerjaan secara transparan lewat notifikasi sistem.
-                        </p>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <section id="tanya-jawab" class="faq-section">
-            <div class="container faq-wrap">
-                <div>
-                    <h2 class="section-title">Pertanyaan Seputar Berlangganan Sistem</h2>
-                    <p class="section-desc" style="margin-bottom:1.25rem;">
-                        Hal-hal penting yang sering ditanyakan pemilik dan pengelola kos sebelum mengaktifkan paket langganan.
-                    </p>
-                    <a href="https://wa.me/6285871444639?text=Halo%20KosinAja%2C%20saya%20ingin%20bertanya%20seputar%20paket%20langganan%20Sistem%20Website%20Manajemen%20Kos." target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
-                        Tanya via WhatsApp 085871444639
-                    </a>
-                </div>
-
-                <div class="faq-list">
-                    <details class="faq-item" open>
-                        <summary>
-                            <span>Berapa lama waktu yang dibutuhkan sampai dashboard aktif setelah saya membayar langganan?</span>
-                            <span class="faq-mark" aria-hidden="true"></span>
-                        </summary>
-                        <div class="faq-answer">
-                            Begitu pembayaran langganan Anda terverifikasi, seluruh fitur pada dashboard pengelola langsung aktif seketika dan siap dipakai mengatur profil kos, unit kamar, hingga penagihan hari itu juga.
-                        </div>
-                    </details>
-
-                    <details class="faq-item">
-                        <summary>
-                            <span>Apakah anak kos atau penghuni saya juga harus membayar biaya langganan bulanan?</span>
-                            <span class="faq-mark" aria-hidden="true"></span>
-                        </summary>
-                        <div class="faq-answer">
-                            Tidak sama sekali. Biaya berlangganan sistem website hanya diperuntukkan bagi pemilik atau pengelola kos, sedangkan seluruh penghuni kos dapat mengakses akun, melihat kontrak digital, mengunggah bukti bayar, dan melapor keluhan secara gratis.
-                        </div>
-                    </details>
-
-                    <details class="faq-item">
-                        <summary>
-                            <span>Kapan saya sebaiknya memilih Paket Pro Mitra dibanding Paket Starter?</span>
-                            <span class="faq-mark" aria-hidden="true"></span>
-                        </summary>
-                        <div class="faq-answer">
-                            Paket Starter (Rp49.000/bulan) cocok untuk properti hingga 15 kamar yang berfokus pada dashboard terpadu, profil kamar, serta penagihan manual dan otomatis. Jika Anda mengelola hingga 50 kamar atau membutuhkan fitur Kontrak Digital, Sistem Keluhan Penghuni berfoto, dan Laporan Keuangan Bulanan, pilihlah Paket Pro Mitra (Rp129.000/bulan). Untuk jumlah kamar di atas 50 pintu disertai layanan bantuan prioritas dan rekap cetak langsung, tersedia Paket Enterprise (Rp299.000/bulan).
-                        </div>
-                    </details>
-
-                    <details class="faq-item">
-                        <summary>
-                            <span>Apakah rekap pemasukan dan pengeluaran kos bisa diunduh untuk pembukuan pribadi?</span>
-                            <span class="faq-mark" aria-hidden="true"></span>
-                        </summary>
-                        <div class="faq-answer">
-                            Bisa. Anda dapat meninjau rekap pemasukan uang sewa serta pengeluaran operasional berdasarkan periode mingguan, bulanan, atau tahunan, lalu mengunduh maupun mencetaknya kapan saja untuk keperluan rekapitulasi usaha kos Anda.
-                        </div>
-                    </details>
-                </div>
-            </div>
-        </section>
-
-        <section id="mulai-langganan" class="closing-section">
-            <div class="container">
-                <div class="closing-card">
-                    <div class="closing-left">
-                        <span class="door-plaque">Solusi Utama Pengelolaan Kos</span>
-                        <h2 style="font-size:clamp(1.55rem, 2.8vw, 2.15rem); margin-top:0.9rem; margin-bottom:0.65rem;">
-                            Hemat Waktu Mengelola, Tingkatkan Kepercayaan Penghuni Kos Anda
-                        </h2>
-                        <p style="color:var(--text-secondary); font-size:0.95rem; margin-bottom:1.15rem;">
-                            Tidak perlu lagi cemas buku kas terselip atau riwayat pembayaran tercecer. Sejak kamar pertama dipromosikan, calon penghuni mendaftar, kontrak digital diterbitkan, tagihan bulanan diverifikasi, hingga laporan keuangan dicetak, semuanya berjalan tertib dalam satu sistem profesional.
-                        </p>
-
-                        <ul style="list-style:none; padding:0; margin:0; display:flex; flex-direction:column; gap:0.5rem; font-size:0.9rem;">
-                            <li>✓ Paket fleksibel mulai Rp49.000/bulan sesuai jumlah pintu</li>
-                            <li>✓ Dashboard langsung aktif setelah verifikasi pembayaran</li>
-                            <li>✓ Kontrak sewa digital, keluhan foto, &amp; laporan kas terpusat</li>
-                            <li>✓ Akses portal website 100% gratis bagi seluruh penghuni kos</li>
-                        </ul>
-                    </div>
-
-                    <div class="closing-right">
-                        <h3 style="font-size:1.35rem; margin-bottom:0.45rem;">Konsultasi &amp; Aktifkan Paket via WhatsApp</h3>
-                        <p style="font-size:0.94rem; color:var(--text-secondary); margin-bottom:1.15rem;">
-                            Hubungi tim KosinAja sekarang untuk menanyakan detail paket, mendaftarkan akun pengelola kos Anda, atau meminta panduan aktivasi sesuai jumlah kamar properti Anda.
-                        </p>
-
-                        <div class="wa-box">
-                            <div style="font-size:0.8rem; color:var(--text-secondary); font-weight:600;">WhatsApp Resmi Aktivasi Pengelola Kos</div>
-                            <div style="font-size:1.35rem; font-weight:700; margin-top:0.15rem;" class="tabular">085871444639</div>
-                            <div style="font-size:0.84rem; color:var(--text-secondary); margin-top:0.2rem;">Siap membantu pemilihan paket Starter, Pro Mitra, maupun Enterprise</div>
-                        </div>
-
-                        <a href="https://wa.me/6285871444639?text=Halo%20KosinAja%2C%20saya%20ingin%20berlangganan%20dan%20mengaktifkan%20Sistem%20Website%20Manajemen%20Kos%20untuk%20properti%20kos%20saya." target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="width:100%; font-size:1rem; padding:0.85rem 1.25rem;">
-                            Hubungi WhatsApp 085871444639 Sekarang
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer class="site-footer">
-        <div class="container footer-inner">
-            <div>
-                <a href="#beranda" class="wordmark" style="padding-left:0;">KosinAja</a>
-                <p style="font-size:0.86rem; color:var(--text-secondary); margin:0.15rem 0 0;">
-                    Sistem Website Manajemen Kos Terpadu untuk Pemilik dan Pengelola Kos.
-                </p>
-            </div>
-
-            <div class="footer-links">
-                <a href="#paket-langganan">Skema Paket</a>
-                <a href="#profil-dan-kamar">Fitur Kamar</a>
-                <a href="#alur-penyewaan">Kontrak Digital</a>
-                <a href="#operasional-harian">Laporan Keuangan</a>
-                <a href="https://wa.me/6285871444639?text=Halo%20KosinAja%2C%20saya%20ingin%20konsultasi%20Sistem%20Website%20Manajemen%20Kos." target="_blank" rel="noopener noreferrer" class="tabular">WhatsApp: 085871444639</a>
-            </div>
+          </dl>
         </div>
-    </footer>
 
-    <script src="script.js" defer></script>
+        <aside class="dashboard-preview" aria-label="Ringkasan ruang kerja pengelola kos">
+          <div class="preview-header">
+            <span class="preview-title">Ruang Kontrol Pengelola Kos</span>
+            <span class="preview-note">Alur Terpadu</span>
+          </div>
+          <ol class="preview-flow">
+            <li>
+              <span class="flow-code">01</span>
+              <div>
+                <strong>Profil &amp; Status Kamar</strong>
+                <span>Pantau kamar terisi, kosong, atau dalam perbaikan.</span>
+              </div>
+            </li>
+            <li>
+              <span class="flow-code">02</span>
+              <div>
+                <strong>Pengajuan &amp; Kontrak Digital</strong>
+                <span>Setujui penyewa lalu terbitkan dokumen kontrak resmi.</span>
+              </div>
+            </li>
+            <li>
+              <span class="flow-code">03</span>
+              <div>
+                <strong>Tagihan &amp; Bukti Bayar</strong>
+                <span>Kirim pengingat jatuh tempo dan verifikasi transfer di dashboard.</span>
+              </div>
+            </li>
+            <li>
+              <span class="flow-code">04</span>
+              <div>
+                <strong>Keluhan &amp; Rekap Keuangan</strong>
+                <span>Tindak lanjuti laporan foto dan cetak laporan mingguan hingga tahunan.</span>
+              </div>
+            </li>
+          </ol>
+        </aside>
+      </div>
+    </section>
+
+    <!-- SECTION 2: Property, Room, Facility & Rule Management -->
+    <section class="section-property" id="fitur-properti">
+      <div class="container property-layout">
+        <div class="property-intro">
+          <p class="section-kicker">Pengelolaan Properti yang Rapi</p>
+          <h2>Tampilkan profil kos, status kamar, dan aturan secara terbuka</h2>
+          <p>
+            Calon penyewa bisa melihat alamat, deskripsi, foto bangunan, dan ketersediaan kamar secara akurat sebelum memutuskan menyewa. Anda bebas menambah atau memperbarui data kapan saja.
+          </p>
+        </div>
+
+        <div class="property-list">
+          <article class="property-row">
+            <span class="row-num" aria-hidden="true">01</span>
+            <div>
+              <h3>Daftar &amp; Status Kamar</h3>
+              <p>Atur nama kamar, tarif bulanan, kapasitas penghuni, dan pantau status ketersediaan (terisi, kosong, atau dalam perbaikan) dalam satu daftar.</p>
+            </div>
+          </article>
+
+          <article class="property-row">
+            <span class="row-num" aria-hidden="true">02</span>
+            <div>
+              <h3>Fasilitas Kos &amp; Kamar</h3>
+              <p>Tampilkan detail fasilitas yang tersedia seperti AC, kamar mandi dalam, akses Wi-Fi, tempat parkir, serta area bersama.</p>
+            </div>
+          </article>
+
+          <article class="property-row">
+            <span class="row-num" aria-hidden="true">03</span>
+            <div>
+              <h3>Peraturan Rumah Kos</h3>
+              <p>Cantumkan aturan tertulis bagi calon maupun penghuni aktif agar lingkungan kos tetap tertib, aman, dan minim kesalahpahaman.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: 3-Step Rental & Digital Contract Flow -->
+    <section class="section-workflow" id="alur-sewa">
+      <div class="container">
+        <div class="section-head-split">
+          <div>
+            <p class="section-kicker">Alur Penyewaan Tercatat Otomatis</p>
+            <h2>Dari pengajuan masuk sampai kontrak digital terbit dalam tiga tahap</h2>
+          </div>
+          <p class="section-head-note">
+            Setiap calon penghuni yang mengajukan sewa lewat website langsung masuk ke daftar pengajuan di dashboard pengelola, tanpa perlu menyalin data manual dari chat.
+          </p>
+        </div>
+
+        <ol class="workflow-steps">
+          <li class="workflow-card">
+            <span class="step-label">Tahap 01</span>
+            <h3>Pemeriksaan Pengajuan</h3>
+            <p>Periksa kelengkapan data diri calon penghuni beserta riwayat pengajuannya langsung dari layar dashboard.</p>
+          </li>
+
+          <li class="workflow-card">
+            <span class="step-label">Tahap 02</span>
+            <h3>Persetujuan Akun</h3>
+            <p>Anda memegang kendali penuh untuk menyetujui atau menolak pengajuan. Begitu disetujui, akun penghuni langsung aktif otomatis.</p>
+          </li>
+
+          <li class="workflow-card">
+            <span class="step-label">Tahap 03</span>
+            <h3>Penerbitan Kontrak Digital</h3>
+            <p>Kelola data penghuni dan terbitkan kontrak sewa digital resmi berisi tanggal mulai, tanggal berakhir, ketentuan khusus, dan rincian total sewa.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- SECTION 4: Interactive Tabbed Daily Operations (Billing, Complaints, Finance) -->
+    <section class="section-ops" id="operasional">
+      <div class="container">
+        <div class="ops-header">
+          <p class="section-kicker">Kontrol Operasional Harian</p>
+          <h2>Tagihan, keluhan penghuni, dan laporan keuangan dalam satu layar</h2>
+        </div>
+
+        <div class="ops-tabs" role="tablist" aria-label="Modul operasional harian">
+          <button
+            type="button"
+            class="ops-tab is-active"
+            role="tab"
+            aria-selected="true"
+            aria-controls="tab-tagihan"
+            id="btn-tab-tagihan"
+          >
+            Tagihan &amp; Verifikasi Bayar
+          </button>
+          <button
+            type="button"
+            class="ops-tab"
+            role="tab"
+            aria-selected="false"
+            aria-controls="tab-keluhan"
+            id="btn-tab-keluhan"
+          >
+            Penanganan Keluhan
+          </button>
+          <button
+            type="button"
+            class="ops-tab"
+            role="tab"
+            aria-selected="false"
+            aria-controls="tab-keuangan"
+            id="btn-tab-keuangan"
+          >
+            Laporan Keuangan &amp; Transaksi
+          </button>
+        </div>
+
+        <div class="ops-panel" id="tab-tagihan" role="tabpanel" aria-labelledby="btn-tab-tagihan">
+          <div class="ops-panel-grid">
+            <div>
+              <h3>Tagihan berkala tanpa terlewat jatuh tempo</h3>
+              <p>
+                Buat tagihan sewa rutin lengkap dengan batas tanggal jatuh tempo. Sistem mengirimkan notifikasi pengingat tagihan langsung kepada penghuni.
+              </p>
+              <p>
+                Saat penghuni mengunggah bukti pembayaran, Anda cukup melakukan pemeriksaan singkat di dashboard untuk memverifikasi dan mencatat transaksi sebagai pembayaran sah.
+              </p>
+            </div>
+            <ul class="ops-highlights">
+              <li>Jadwal tagihan rutin dengan batas tanggal jatuh tempo jelas</li>
+              <li>Notifikasi pengingat tagihan langsung ke penghuni</li>
+              <li>Verifikasi bukti transfer dalam satu layar dashboard</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="ops-panel" id="tab-keluhan" role="tabpanel" aria-labelledby="btn-tab-keluhan" hidden>
+          <div class="ops-panel-grid">
+            <div>
+              <h3>Laporan kerusakan lengkap dengan foto dan status jelas</h3>
+              <p>
+                Terima laporan keluhan atau kerusakan fasilitas dari penghuni disertai bukti foto agar Anda langsung memahami kondisinya tanpa bolak-balik bertanya.
+              </p>
+              <p>
+                Tentukan tindakan perbaikan yang diperlukan lalu kirim tanggapan serta pembaruan status pengerjaan secara transparan lewat notifikasi sistem.
+              </p>
+            </div>
+            <ul class="ops-highlights">
+              <li>Laporan keluhan dilengkapi foto bukti kerusakan dari penghuni</li>
+              <li>Pencatatan tindakan perbaikan secara terstruktur</li>
+              <li>Pembaruan status pengerjaan terkirim lewat notifikasi sistem</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="ops-panel" id="tab-keuangan" role="tabpanel" aria-labelledby="btn-tab-keuangan" hidden>
+          <div class="ops-panel-grid">
+            <div>
+              <h3>Rekap pemasukan dan pengeluaran siap unduh kapan saja</h3>
+              <p>
+                Pantau total pemasukan dari uang sewa sekaligus pencatatan pengeluaran operasional kos berdasarkan periode yang Anda butuhkan: mingguan, bulanan, atau tahunan.
+              </p>
+              <p>
+                Seluruh laporan keuangan dan riwayat transaksi dapat langsung diunduh atau dicetak kapan saja untuk kebutuhan rekapitulasi bisnis kos Anda.
+              </p>
+            </div>
+            <ul class="ops-highlights">
+              <li>Rekap pemasukan sewa dan pengeluaran operasional terpisah rapi</li>
+              <li>Filter laporan berdasarkan periode mingguan, bulanan, atau tahunan</li>
+              <li>Siap unduh dan cetak kapan saja untuk pembukuan bisnis</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: Subscription Plans (Dark Timber Band) -->
+    <section class="section-pricing" id="paket">
+      <div class="container">
+        <div class="pricing-header">
+          <p class="section-kicker section-kicker-light">Skema Langganan Fleksibel</p>
+          <h2>Pilih paket sesuai jumlah kamar yang Anda kelola</h2>
+          <p class="pricing-lead">
+            Hanya pemilik atau pengelola kos yang berlangganan sistem website. Penghuni kos dapat mengakses akun mereka secara gratis, dan seluruh fitur dashboard langsung aktif setelah pembayaran terverifikasi.
+          </p>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="plan-card">
+            <div class="plan-top">
+              <span class="plan-capacity">Hingga 15 Kamar</span>
+              <h3>Paket Starter</h3>
+              <p class="plan-price">Rp49.000 <span>/ bulan</span></p>
+            </div>
+            <ul class="plan-features">
+              <li>Akses Dashboard Terpadu</li>
+              <li>Pengelolaan Profil &amp; Data Kamar</li>
+              <li>Penagihan Manual &amp; Otomatis</li>
+            </ul>
+            <a
+              href="https://wa.me/6285871444639?text=Halo%20KosinAja%2C%20saya%20ingin%20berlangganan%20Paket%20Starter%20(hingga%2015%20kamar%20-%20Rp49.000%2Fbulan)."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary btn-full"
+            >
+              Pilih Paket Starter via WA
+            </a>
+          </article>
+
+          <article class="plan-card plan-card-featured">
+            <div class="plan-top">
+              <span class="plan-capacity">Hingga 50 Kamar</span>
+              <h3>Paket Pro Mitra</h3>
+              <p class="plan-price">Rp129.000 <span>/ bulan</span></p>
+            </div>
+            <ul class="plan-features">
+              <li>Semua Fitur Dasar Paket Starter</li>
+              <li>Penerbitan Kontrak Digital</li>
+              <li>Sistem Keluhan Penghuni</li>
+              <li>Laporan Keuangan Bulanan</li>
+            </ul>
+            <a
+              href="https://wa.me/6285871444639?text=Halo%20KosinAja%2C%20saya%20ingin%20berlangganan%20Paket%20Pro%20Mitra%20(hingga%2050%20kamar%20-%20Rp129.000%2Fbulan)."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary btn-full"
+            >
+              Pilih Paket Pro Mitra via WA
+            </a>
+          </article>
+
+          <article class="plan-card">
+            <div class="plan-top">
+              <span class="plan-capacity">Tanpa Batas Kamar</span>
+              <h3>Paket Enterprise</h3>
+              <p class="plan-price">Rp299.000 <span>/ bulan</span></p>
+            </div>
+            <ul class="plan-features">
+              <li>Seluruh Fitur Lengkap KosinAja</li>
+              <li>Prioritas Layanan Bantuan</li>
+              <li>Rekap Transaksi Cetak Langsung</li>
+            </ul>
+            <a
+              href="https://wa.me/6285871444639?text=Halo%20KosinAja%2C%20saya%20ingin%20berlangganan%20Paket%20Enterprise%20(tanpa%20batas%20kamar%20-%20Rp299.000%2Fbulan)."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary btn-full"
+            >
+              Pilih Paket Enterprise via WA
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: Final WhatsApp CTA -->
+    <section class="section-cta">
+      <div class="container">
+        <div class="cta-box">
+          <div>
+            <p class="section-kicker">Mulai Kelola Kos Lebih Tertib</p>
+            <h2>Siap memindahkan operasional kos Anda ke satu sistem?</h2>
+            <p>
+              Konsultasikan jumlah kamar dan kebutuhan kos Anda langsung lewat WhatsApp agar tim kami bantu menyiapkan paket yang paling pas.
+            </p>
+          </div>
+          <div class="cta-actions">
+            <a
+              href="https://wa.me/6285871444639?text=Halo%20KosinAja%2C%20saya%20ingin%20konsultasi%20dan%20mendaftar%20Sistem%20Website%20Manajemen%20Kos."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary btn-lg"
+            >
+              Hubungi WhatsApp (0858-7144-4639)
+            </a>
+            <span class="cta-note">Respon langsung lewat WhatsApp resmi: 085871444639</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy"><strong>KosinAja</strong> · Sistem Website Manajemen Kos untuk Pemilik &amp; Pengelola</p>
+      <nav class="footer-nav" aria-label="Navigasi bawah">
+        <a href="#beranda">Beranda</a>
+        <a href="#fitur-properti">Profil &amp; Kamar</a>
+        <a href="#alur-sewa">Kontrak Digital</a>
+        <a href="#operasional">Operasional</a>
+        <a href="#paket">Paket Harga</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
 </body>
 </html>
